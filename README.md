@@ -28,23 +28,22 @@ Meu foco está em extrair valor de volumes complexos de dados e construir pipeli
 
 ---
 
-### 🚀 Projetos em Destaque
+## 🚀 Projetos em Destaque
 
-**[Análise de Dados Eleições 2022 — Auditoria & Analytics](https://github.com/patrickcods/projeto-analise-dados-eleitorais)**
-Projeto focado em Data Discovery, engenharia reversa e tratamento de dados públicos massivos do TSE.
-* **ETL & Tratamento de Dados:** Extração, limpeza e consolidação de grandes bases de dados brutos, garantindo a consistência, qualidade e rastreabilidade das informações.
-* **Inteligência de Negócio:** Modelagem de dados e geração de relatórios analíticos estruturados com foco em identificar padrões, anomalias e indicadores de desempenho (KPIs) regionais.
+**Brasil em Dados — Ep. 1: Custo de Reprodução da Força de Trabalho (2014-2025)**  
+**Stack:** Python · Pandas · Power BI · DAX  
+Modelagem dimensional (Star Schema) de indicadores econômicos públicos (salário mínimo, IPCA, carga tributária, Índice de Gini), com métricas DAX customizadas e dashboard analítico para identificação de tendências estruturais do poder de compra ao longo de 11 anos.  
+**Link do Projeto:** [github.com/patrickcods/brasil-em-dados](https://github.com/patrickcods/brasil-em-dados)
 
-**[MatchRate — Plataforma de Engajamento & Analytics Esportivo](https://github.com/patrickcods/MatchRate)**
-Plataforma full-stack projetada para a coleta, processamento de dados e análise de performance.
-* **Pipeline de Dados & Infraestrutura:** Modelagem de dados relacionais com PostgreSQL e SQLAlchemy, containerizados via Docker com ambiente robusto e seguro (JWT).
-* **Análise de Indicadores (KPIs):** Backend construído em FastAPI para tratamento ágil de dados que alimentam dashboards dinâmicos e métricas de performance esportiva em tempo real.
+**Análise Eleitoral 2022 — Eficiência Financeira e Conversão de Votos**  
+**Stack:** Python · Pandas · Seaborn · Matplotlib · Jupyter Notebook  
+Análise exploratória de dados reais do TSE cruzando financiamento de campanha e votos nominais. Criação da métrica "custo por voto", identificação de outliers e análise de estratégias de captação dos finalistas do 2º turno.  
+**Link do Projeto:** [github.com/patrickcods/eleicoes-2022-data-analysis](https://github.com/patrickcods/eleicoes-2022-data-analysis)
 
-**[FilmArcs — Gestão de Ativos & Dashboards de Mídia](https://github.com/patrickcods/FilmArcs)**
-Plataforma de curadoria cinematográfica focada em integração e consumo estruturado de dados.
-* **Integração de Dados:** Consumo e tratamento de grandes volumes de informações via TMDB API, com persistência rápida e mapeada em SQLite.
-* **Visualização de Dados:** Dashboards interativos projetados para análise de jornadas e padrões narrativos de forma clara e gerencial.
-
+**FilmArcs — Curadoria e Análise de Dados de Mídia**  
+**Stack:** Python · FastAPI · SQLite · React · TMDB API  
+Pipeline de ingestão, tratamento e persistência de dados cinematográficos via integração com a API do TMDB, com categorização estruturada e dashboards analíticos para acompanhamento da jornada de engajamento do usuário.  
+**Link do Projeto:** [github.com/patrickcods/FilmArcs](https://github.com/patrickcods/FilmArcs)
 ---
 
 ### 💼 Experiência Prática & Inteligência de Negócios
