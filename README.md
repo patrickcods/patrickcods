@@ -44,6 +44,7 @@ Análise exploratória de dados reais do TSE cruzando financiamento de campanha 
 **Stack:** Python · FastAPI · SQLite · React · TMDB API  
 Pipeline de ingestão, tratamento e persistência de dados cinematográficos via integração com a API do TMDB, com categorização estruturada e dashboards analíticos para acompanhamento da jornada de engajamento do usuário.  
 **Link do Projeto:** [github.com/patrickcods/FilmArcs](https://github.com/patrickcods/FilmArcs)
+
 ---
 
 ### 💼 Experiência Prática & Inteligência de Negócios
