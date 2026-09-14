@@ -1,6 +1,10 @@
 # Olá, eu sou o Patrick Carvalho Souza! 👋
 
+**Desenvolvedor Backend & Analista de Dados | SQL Avançado, Python e Inteligência de Negócios**
 
+Tenho 22 anos, sou de Nova Iguaçu - RJ, e atuo na intersecção entre o desenvolvimento de sistemas robustos e a engenharia/análise de dados. Atualmente, sou graduando em **Análise e Desenvolvimento de Sistemas** (UNINTER - Polo Nova Iguaçu). 
+
+Meu foco está em extrair valor de volumes complexos de dados e construir pipelines eficientes. Combino a criação de APIs RESTful de alta performance em **Python (FastAPI)** com consultas avançadas em bancos de dados relacionais (**PostgreSQL, SQL**) e a criação de dashboards executivos estruturados para suporte à tomada de decisão estratégica. 
 
 ---
 
